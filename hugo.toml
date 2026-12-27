@@ -1,0 +1,26 @@
+baseURL = "https://junoisthe.best/"
+title = "Juno IS the best"
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  description = "Juno."
+  now = "Obsessing over Spider-Man and playing deadlock like a chud..."
+
+  [[params.links]]
+    name = "GitHub"
+    url = "https://github.com/juniperorjuno"
+    icon = "fa-brands fa-github"
+  [[params.links]]
+    name = "Email"
+    url = "mailto:webmistress@junoisthe.best"
+    icon = "fa-solid fa-envelope"
+
+[menus]
+  [[menus.main]]
+    name = "Home"
+    pageRef = "/"
+    weight = 1
+  [[menus.main]]
+    name = "Projects"
+    pageRef = "/projects"
+    weight = 2

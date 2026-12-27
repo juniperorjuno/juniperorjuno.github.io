@@ -1,0 +1,18 @@
+{{ define "main" }}
+<section>
+  <h1>{{ .Title }}</h1>
+  {{ with .Site.Params.now }}<p class="now"><strong>Right now:</strong> {{ . }}</p>{{ end }}
+  {{ .Content }}
+</section>
+<section>
+  <h2>Blog</h2>
+  {{ range first 5 (where .Site.RegularPages "Section" "blog") }}
+  <article>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <small>{{ .Date.Format "Jan 2, 2006" }}</small>
+    {{ .Summary }}
+  </article>
+  {{ end }}
+  <a href="{{ "blog/" | relURL }}">All posts</a>
+</section>
+{{ end }}
